@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="tr">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Rezervasyon | Takilan Otomotiv</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/app.js" defer></script>
+</head>
+
+<body>
+    <header class="header">
+        <div class="wrap nav"><a class="brand" href="index.html" aria-label="Takılan Otomotiv ana sayfa"><img class="brand-logo" src="images/takilan-logo.webp" alt="Takılan Otomotiv logosu"></a><button
+                class="nav-toggle" aria-label="Menüyü aç" aria-expanded="false">☰</button>
+            <nav class="nav-links"><a href="index.html">Ana Sayfa</a><a href="vehicles.html">Araçlarımız</a><a
+                    href="about.html">Hakkımızda</a><a href="contact.html">İletişim</a></nav><a class="nav-reserve"
+                href="booking.html">Rezervasyon ↗</a>
+        </div>
+    </header>
+    <main>
+        <section class="inner-hero">
+            <div class="wrap"><span class="eyebrow">REZERVASYON</span>
+                <h1>Rezervasyonunuzu<br><em>tamamlayın.</em></h1>
+                <p>Araç ve tarih bilgilerinizi girerek rezervasyon talebinizi oluşturun.</p>
+            </div>
+        </section>
+        <section class="section wrap booking-layout">
+            <div>
+                <div class="section-head compact-head">
+                    <div><span class="eyebrow">SEÇİMLERİNİZ</span>
+                        <h2>Rezervasyon sepeti</h2>
+                    </div><a class="quiet-link" href="vehicles.html">Araç ekle +</a>
+                </div>
+                <div id="booking-cart" class="booking-cart"></div>
+                <div id="booking-empty" class="empty">
+                    <h3>Henüz araç seçmediniz.</h3>
+                    <p>Önce araçlarımız sayfasından araç ekleyin.</p><a class="btn btn-dark"
+                        href="vehicles.html">Araçları incele</a>
+                </div>
+            </div>
+            <aside class="booking-form-panel"><span class="eyebrow">KİRALAMA BİLGİLERİ</span>
+                <h3>Rezervasyon detayları</h3>
+                <form id="booking-form"><label>Ad soyad<input id="booking-name" required minlength="3"
+                            placeholder="Ad Soyad"></label><label>E-posta<input id="booking-email" type="email" required
+                            placeholder="ornek@mail.com"></label>
+                    <div class="form-two"><label>Alış tarihi<input id="booking-pickup" type="date"
+                                required></label><label>İade tarihi<input id="booking-return" type="date"
+                                required></label></div><label>Teslim noktası<select id="booking-location" required>
+                            <option value="">Nokta seçin</option>
+                            <option>İstanbul Merkez</option>
+                            <option>Ankara Merkez</option>
+                            <option>İzmir Merkez</option>
+                        </select></label>
+                    <p class="fineprint">Rezervasyon talebi önizlemesi bu tarayıcıda oluşturulur. İşletmeye çevrim içi iletim ve ödeme altyapısı henüz bağlı değildir; kart bilgisi girmeyin.</p>
+                    <div class="total-line"><span>Seçilen araç</span><b id="booking-count">0</b></div>
+                    <div class="total-line"><span>Günlük toplam</span><b id="booking-daily">₺0</b></div>
+                    <div class="total-line"><span>Kiralama süresi</span><b id="booking-days">Tarih seçilmedi</b></div>
+                    <div class="total-line total-emphasis"><span>Genel toplam</span><b id="booking-total">₺0 / günlük</b></div>
+                    <p id="booking-feedback" class="feedback"></p><button class="btn btn-accent full"
+                        id="complete-booking" type="submit">Rezervasyonu tamamla ↗</button>
+                </form>
+            </aside>
+        </section>
+        <div id="booking-success" class="success-layer hidden" role="dialog" aria-modal="true">
+            <div class="success-box"><span class="success-check">✓</span><span class="eyebrow">REZERVASYON ÖZETİ</span>
+                <h2>Bilgileriniz hazırlandı.</h2>
+                <p id="booking-success-summary">Rezervasyon özeti bu tarayıcıda oluşturuldu. İşletmeye henüz iletilmedi ve araç tahsisi yapılmadı.</p>
+                <p class="fineprint">Bu bir demo rezervasyon talebidir; işletmeye çevrim içi gönderim yapılmaz.</p><button
+                    class="btn btn-dark" id="success-close">Siteye dön</button>
+            </div>
+        </div>
+    </main>
+    <section class="map-section wrap" aria-label="Takilan Otomotiv konum haritası">
+        <div class="map-panel">
+            <div class="map-copy">
+                <span class="eyebrow">İSTANBUL · KADIKÖY</span>
+                <h2>Yolunuz<br><em>İstanbul'a</em> düşerse.</h2>
+                <p>İstanbul, Kadıköy – Bağdat Caddesi çevresini harita üzerinden inceleyebilirsiniz.</p>
+                
+                <a class="map-open" href="https://www.google.com/maps/search/?api=1&amp;query=Ba%C4%9Fdat+Caddesi%2C+Kad%C4%B1k%C3%B6y%2C+%C4%B0stanbul" target="_blank" rel="noopener">Google Maps'te yol tarifi al ↗</a>
+            </div>
+            <div class="map-frame">
+                <iframe title="Bağdat Caddesi çevresi - Kadıköy, İstanbul" src="https://maps.google.com/maps?q=Ba%C4%9Fdat%20Caddesi%2C%20Kad%C4%B1k%C3%B6y%2C%20%C4%B0stanbul&amp;z=14&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+            </div>
+        </div>
+    </section>
+    <footer class="footer">
+        <div class="wrap footer-top">
+            <div><a class="brand brand-foot" href="index.html" aria-label="Takılan Otomotiv ana sayfa"><img class="footer-brand-logo" src="images/takilan-logo.webp" alt="Takılan Otomotiv logosu"></a>
+                <p>Her yolculukta güven, her kilometrede konfor.</p>
+            </div>
+            <div class="foot-links"><a href="vehicles.html">Araçlarımız</a><a href="about.html">Hakkımızda</a><a
+                    href="contact.html">İletişim</a></div>
+            <div class="foot-contact"><b>İletişim</b><span>Bilgi ve rezervasyon için iletişim formumuzu kullanın.</span>
+            </div>
+        </div>
+        <div class="wrap footer-bottom"><span>© 2026 Takilan Otomotiv</span><span>Yolculuğunuz için doğru araç, doğru başlangıç.</span></div>
+    </footer>
+</body>
+
+</html>

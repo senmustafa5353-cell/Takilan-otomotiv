@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="tr">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>İletişim | Takilan Otomotiv</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/app.js" defer></script>
+</head>
+
+<body>
+    <header class="header">
+        <div class="wrap nav"><a class="brand" href="index.html" aria-label="Takılan Otomotiv ana sayfa"><img class="brand-logo" src="images/takilan-logo.webp" alt="Takılan Otomotiv logosu"></a><button
+                class="nav-toggle" aria-label="Menüyü aç" aria-expanded="false">☰</button>
+            <nav class="nav-links"><a href="index.html">Ana Sayfa</a><a href="vehicles.html">Araçlarımız</a><a
+                    href="about.html">Hakkımızda</a><a href="contact.html">İletişim</a></nav><a class="nav-reserve"
+                href="booking.html">Rezervasyon ↗</a>
+        </div>
+    </header>
+    <main>
+        <section class="inner-hero">
+            <div class="wrap"><span class="eyebrow">BİZE ULAŞIN</span>
+                <h1>Size yardımcı<br><em>olalım.</em></h1>
+                <p>Sorularınızı iletişim formundan bize iletebilirsiniz.</p>
+            </div>
+        </section>
+        <section class="section wrap contact-grid">
+            <div><span class="eyebrow">İLETİŞİM BİLGİLERİ</span>
+                <h2>Takilan Otomotiv<br>ile iletişim.</h2>
+                <p class="fineprint">Sorularınız ve araç kiralama talepleriniz için aşağıdaki formu doldurabilirsiniz. Form şu anda çevrim içi gönderim hizmetine bağlı değildir.</p>
+            </div>
+            <form id="contact-form" class="form-panel">
+                <h3>Mesajınızı gönderin</h3><label>Ad soyad<input id="contact-name" required minlength="3"
+                        placeholder="Ad Soyad"></label><label>E-posta<input id="contact-email" type="email" required
+                        placeholder="ornek@mail.com"></label><label>Konu<select id="contact-topic" required>
+                        <option value="">Konu seçin</option>
+                        <option>Rezervasyon</option>
+                        <option>Araç bilgisi</option>
+                        <option>Diğer</option>
+                    </select></label><label>Mesaj<textarea id="contact-message" required minlength="10" rows="4"
+                        placeholder="Mesajınızı yazın..."></textarea></label>
+                <p id="contact-feedback" class="feedback"></p><button class="btn btn-dark" type="submit">Mesajı gönder
+                    →</button>
+            </form>
+        </section>
+</main>
+    <section class="map-section wrap" aria-label="Takilan Otomotiv konum haritası">
+        <div class="map-panel">
+            <div class="map-copy">
+                <span class="eyebrow">İSTANBUL · KADIKÖY</span>
+                <h2>Yolunuz<br><em>İstanbul'a</em> düşerse.</h2>
+                <p>İstanbul, Kadıköy – Bağdat Caddesi çevresini harita üzerinden inceleyebilirsiniz.</p>
+                
+                <a class="map-open" href="https://www.google.com/maps/search/?api=1&amp;query=Ba%C4%9Fdat+Caddesi%2C+Kad%C4%B1k%C3%B6y%2C+%C4%B0stanbul" target="_blank" rel="noopener">Google Maps'te yol tarifi al ↗</a>
+            </div>
+            <div class="map-frame">
+                <iframe title="Bağdat Caddesi çevresi - Kadıköy, İstanbul" src="https://maps.google.com/maps?q=Ba%C4%9Fdat%20Caddesi%2C%20Kad%C4%B1k%C3%B6y%2C%20%C4%B0stanbul&amp;z=14&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+            </div>
+        </div>
+    </section>
+    <footer class="footer">
+        <div class="wrap footer-top">
+            <div><a class="brand brand-foot" href="index.html" aria-label="Takılan Otomotiv ana sayfa"><img class="footer-brand-logo" src="images/takilan-logo.webp" alt="Takılan Otomotiv logosu"></a>
+                <p>Her yolculukta güven, her kilometrede konfor.</p>
+            </div>
+            <div class="foot-links"><a href="vehicles.html">Araçlarımız</a><a href="about.html">Hakkımızda</a><a
+                    href="contact.html">İletişim</a></div>
+            <div class="foot-contact"><b>İletişim</b><span>Bilgi ve rezervasyon için iletişim formumuzu kullanın.</span>
+            </div>
+        </div>
+        <div class="wrap footer-bottom"><span>© 2026 Takilan Otomotiv</span><span>Yolculuğunuz için doğru araç, doğru başlangıç.</span></div>
+    </footer>
+</body>
+
+</html>

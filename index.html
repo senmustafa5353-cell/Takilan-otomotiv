@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="tr">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Araç Kiralama | Takilan Otomotiv</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/app.js" defer></script>
+</head>
+
+<body>
+    <header class="header">
+        <div class="wrap nav"><a class="brand" href="index.html" aria-label="Takılan Otomotiv ana sayfa"><img class="brand-logo" src="images/takilan-logo.webp" alt="Takılan Otomotiv logosu"></a><button
+                class="nav-toggle" aria-label="Menüyü aç" aria-expanded="false">☰</button>
+            <nav class="nav-links"><a href="index.html">Ana Sayfa</a><a href="vehicles.html">Araçlarımız</a><a
+                    href="about.html">Hakkımızda</a><a href="contact.html">İletişim</a></nav><a class="nav-reserve"
+                href="booking.html">Rezervasyon ↗</a>
+        </div>
+    </header>
+    <main>
+        <section class="hero">
+            <div class="wrap hero-layout">
+                <div class="hero-copy">
+                    <div class="eyebrow"><span></span> YOLCULUĞUNUZ BİZİMLE BAŞLAR</div>
+                    <h1>Yolun keyfi<br><em>aracınızla</em> başlar.</h1>
+                    <p>İster şehir içinde, ister uzun yolda… Size uygun aracı seçin, birkaç adımda rezervasyonunuzu
+                        oluşturun.</p>
+                    <div class="hero-actions"><a class="btn btn-dark" href="vehicles.html">Araçları keşfet ↗</a><a
+                            class="quiet-link" href="about.html">Bizi tanıyın →</a></div>
+                    <div class="hero-trust">
+                        <div><strong>Kolay</strong><small>Online rezervasyon</small></div>
+                        <div><strong>Şeffaf</strong><small>Günlük fiyatlar</small></div>
+                        <div><strong>Güvenli</strong><small>Rezervasyon desteği</small></div>
+                    </div>
+                </div>
+                <div class="hero-photo"><img src="images/renault-clio.webp" alt="Beyaz Renault Clio araç fotoğrafı">
+                    <div class="photo-caption"><span>ŞEHİR İÇİ FAVORİSİ</span><b>Renault Clio</b><small>Günlük
+                            ₺1.250’den başlayan fiyatlarla</small></div><span class="photo-number">01 / FİLO</span>
+                </div>
+            </div>
+        </section>
+        <section class="section wrap">
+            <div class="section-head">
+                <div><span class="eyebrow">FİLOMÜZDEN SEÇKİ</span>
+                    <h2>Yolunuza uygun<br>aracınız burada.</h2>
+                </div><a class="quiet-link" href="vehicles.html">Tüm araçlar ↗</a>
+            </div>
+            <div class="vehicle-grid" id="home-vehicles"></div>
+        </section>
+        <section class="service-strip">
+            <div class="wrap service-grid">
+                <div><span class="service-icon">01</span>
+                    <h3>Kolay rezervasyon</h3>
+                    <p>Aracınızı seçin, tarihleri belirleyin ve talebinizi oluşturun.</p>
+                </div>
+                <div><span class="service-icon">02</span>
+                    <h3>Fiyatı önceden görün</h3>
+                    <p>Günlük ücret ve tahmini toplam tutar işlem öncesinde görünür.</p>
+                </div>
+                <div><span class="service-icon">03</span>
+                    <h3>İhtiyacınıza uygun filo</h3>
+                    <p>Ekonomi ve konfor seçeneklerini keşfedin.</p>
+                </div>
+            </div>
+        </section>
+        <section class="wrap closing">
+            <div><span class="eyebrow">TAKILAN OTOMOTİV</span>
+                <h2>Bir sonraki yolculuk<br>için hazır mısınız?</h2>
+            </div><a class="btn btn-light" href="vehicles.html">Aracınızı seçin ↗</a>
+        </section>
+    </main>
+    <section class="map-section wrap" aria-label="Takilan Otomotiv konum haritası">
+        <div class="map-panel">
+            <div class="map-copy">
+                <span class="eyebrow">İSTANBUL · KADIKÖY</span>
+                <h2>Yolunuz<br><em>İstanbul'a</em> düşerse.</h2>
+                <p>İstanbul, Kadıköy – Bağdat Caddesi çevresini harita üzerinden inceleyebilirsiniz.</p>
+                
+                <a class="map-open" href="https://www.google.com/maps/search/?api=1&amp;query=Ba%C4%9Fdat+Caddesi%2C+Kad%C4%B1k%C3%B6y%2C+%C4%B0stanbul" target="_blank" rel="noopener">Google Maps'te yol tarifi al ↗</a>
+            </div>
+            <div class="map-frame">
+                <iframe title="Bağdat Caddesi çevresi - Kadıköy, İstanbul" src="https://maps.google.com/maps?q=Ba%C4%9Fdat%20Caddesi%2C%20Kad%C4%B1k%C3%B6y%2C%20%C4%B0stanbul&amp;z=14&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+            </div>
+        </div>
+    </section>
+    <footer class="footer">
+        <div class="wrap footer-top">
+            <div><a class="brand brand-foot" href="index.html" aria-label="Takılan Otomotiv ana sayfa"><img class="footer-brand-logo" src="images/takilan-logo.webp" alt="Takılan Otomotiv logosu"></a>
+                <p>Her yolculukta güven, her kilometrede konfor.</p>
+            </div>
+            <div class="foot-links"><a href="vehicles.html">Araçlarımız</a><a href="about.html">Hakkımızda</a><a
+                    href="contact.html">İletişim</a></div>
+            <div class="foot-contact"><b>İletişim</b><span>Bilgi ve rezervasyon için iletişim formumuzu kullanın.</span>
+            </div>
+        </div>
+        <div class="wrap footer-bottom"><span>© 2026 Takilan Otomotiv</span><span>Yolculuğunuz için doğru araç, doğru başlangıç.</span></div>
+    </footer>
+</body>
+
+</html>
