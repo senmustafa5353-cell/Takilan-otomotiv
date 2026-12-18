@@ -4,6 +4,8 @@
 **Öğrenci No:** 251030075  
 **Ders:** Web Programlama — Final Projesi
 
+Canlı Site : https://senmustafa5353-cell.github.io/Takilan-otomotiv/
+
 ## Proje hakkında
 Takilan Otomotiv; araçları listeleme, arama, sınıfa göre filtreleme, günlük fiyata göre sıralama ve seçilen araçlar için rezervasyon talebi önizlemesi hazırlama özelliklerine sahip, mobil uyumlu çok sayfalı bir araç kiralama web sitesidir.
 
